@@ -35,7 +35,7 @@ import {
   Target,
   Plane,
   Shield,
-  Home,
+  Home as HomeIcon,
   Car,
   Coffee,
   Tv,
@@ -106,7 +106,7 @@ const INITIAL_TRANSACTIONS: Transaction[] = [
 const INITIAL_GOALS: SavingsGoal[] = [
   { id: 1, name: "Vacation",       icon: Plane,   target: 20000,  saved: 15000,  color: "bg-tertiary"  },
   { id: 2, name: "Emergency Fund", icon: Shield,  target: 50000,  saved: 35000,  color: "bg-primary"   },
-  { id: 3, name: "Land Saving",    icon: Home,    target: 550000, saved: 550000, color: "bg-green-600" },
+  { id: 3, name: "Land Saving",    icon: HomeIcon, target: 550000, saved: 550000, color: "bg-green-600" },
   { id: 4, name: "New Car",        icon: Car,     target: 200000, saved: 80000,  color: "bg-amber-500" },
 ]
 
