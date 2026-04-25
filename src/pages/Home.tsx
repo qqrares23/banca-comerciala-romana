@@ -35,7 +35,7 @@ import {
   Target,
   Plane,
   Shield,
-  Laptop,
+  Home,
   Car,
   Coffee,
   Tv,
@@ -104,10 +104,10 @@ const INITIAL_TRANSACTIONS: Transaction[] = [
 ]
 
 const INITIAL_GOALS: SavingsGoal[] = [
-  { id: 1, name: "Vacation",       icon: Plane,   target: 3000, saved: 2550, color: "bg-tertiary"  },
-  { id: 2, name: "Emergency Fund", icon: Shield,  target: 5000, saved: 3250, color: "bg-primary"   },
-  { id: 3, name: "New Laptop",     icon: Laptop,  target: 2500, saved: 1000, color: "bg-secondary" },
-  { id: 4, name: "New Car",        icon: Car,     target: 15000, saved: 4200, color: "bg-amber-500"},
+  { id: 1, name: "Vacation",       icon: Plane,   target: 20000,  saved: 15000,  color: "bg-tertiary"  },
+  { id: 2, name: "Emergency Fund", icon: Shield,  target: 50000,  saved: 35000,  color: "bg-primary"   },
+  { id: 3, name: "Land Saving",    icon: Home,    target: 550000, saved: 550000, color: "bg-green-600" },
+  { id: 4, name: "New Car",        icon: Car,     target: 200000, saved: 80000,  color: "bg-amber-500" },
 ]
 
 const BILL_TYPES = ["Electricity", "Water", "Gas", "Internet", "Phone"]
